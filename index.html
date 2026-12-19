@@ -1,0 +1,280 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>rummyLab · The table</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8f3;color:#192945;font:15px Arial,sans-serif;--blue:#274fd1;--line:#d6dbe0}button{cursor:pointer;font:inherit;color:inherit;background:white;border:1px solid var(--line);border-radius:7px;padding:10px 15px;font-weight:500}button:hover:not(:disabled){border-color:var(--blue);color:var(--blue)}button:disabled{cursor:default;opacity:.48}header,nav,.row,.actions,.identity{display:flex;align-items:center;gap:12px}header,.row{justify-content:space-between}header{border-bottom:1px solid var(--line);padding:18px max(4%,(100% - 1180px)/2);background:#fffefa}strong{font: bold 29px Georgia;letter-spacing:-1.5px}strong i{color:var(--blue)}.logo{display:inline-block;vertical-align:middle;width:29px;height:36px;background:var(--blue);color:white;transform:rotate(-12deg);font:25px/36px Georgia;text-align:center;border-radius:5px;margin-right:10px}.plain{background:transparent;border-color:transparent}.primary,.primary:hover:not(:disabled){background:var(--blue);color:white}main{max-width:1220px;margin:auto;padding:26px 20px}.tag,small,.mono{font:12px 'Courier New',monospace;letter-spacing:.06em}small,.tag{text-transform:uppercase;font-weight:bold;color:#647287}.tag{color:var(--blue)}.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:20px;margin-top:18px}.table,aside section,dialog,#lab{border:1px solid var(--line);border-radius:14px;background:white;overflow:hidden}.field{background-color:#edf1fa;background-image:linear-gradient(#4264ad10 1px,transparent 1px),linear-gradient(90deg,#4264ad10 1px,transparent 1px);background-size:24px 24px;padding:21px 26px;position:relative}.avatar{background:#203557;color:white;border-radius:50%;width:36px;text-align:center;font:italic 23px/36px Georgia}.identity b{display:block;margin-bottom:3px}.fan,.hand,.center{display:flex;justify-content:center;align-items:center}.fan{margin:-24px auto 25px;padding-right:24px}.back,.card{position:relative;display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:space-between;width:84px;height:118px;background:#fffefa;border:1px solid #bfc8d8;border-radius:8px;padding:6px;box-shadow:0 3px 5px #10254d14;font:bold 21px/1 Georgia;flex-shrink:0;color:#182941}.back{background:repeating-radial-gradient(ellipse at center,transparent 0 3px,#bbd3ff69 3px 4px),#254ec8;border:4px solid white;outline:1px solid #24448d42;box-shadow:inset 0 0 0 3px #254ec8,inset 0 0 0 4px #bed2ff,0 3px 4px #183f8520}.fan .back{width:51px;height:72px;margin-right:-23px;border-width:2px;border-radius:5px}.card em{font:42px Georgia;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}.card span{align-self:end;transform:rotate(180deg)}.red{color:#c63b44}.center{gap:40px;text-align:center}.center small{display:block;margin-top:13px}.center .back{box-shadow:0 3px white,0 4px #bcc4d1,0 7px white,0 8px #bcc4d1}.center button:not(:disabled):hover,.hand button:hover{transform:translateY(-5px)}.center button:disabled{opacity:1}.status{text-align:center;font:italic 19px Georgia;margin-top:23px}.tray{padding:20px 24px 24px;border-top:1px solid var(--line)}.hand{margin:32px 0 25px;padding-right:3%;touch-action:pan-y}.hand .card{width:11%;height:auto;aspect-ratio:.68;margin-right:-3%;transition:transform .15s;touch-action:none}.card.selected{transform:translateY(-14px)!important;outline:2px solid var(--blue)}.actions{justify-content:center}.actions button{min-width:155px}aside{display:flex;flex-direction:column;gap:16px}aside section,#lab{padding:20px}h2{font:24px Georgia;margin:0 0 16px}p{line-height:1.55;color:#506079}.goal{display:flex;gap:6px;margin:14px 0;align-items:center}.goal i{font:normal 17px Georgia;background:#ecf1ff;color:#284cb6;width:25px;text-align:center;padding:5px 0;border-radius:4px}.goal span{margin-left:auto;font-size:13px}.log{flex:1}.entry{border-top:1px solid #e5e8ee;padding:12px 0;line-height:1.5;font-size:14px}.entry b{color:var(--blue)}.scroll{max-height:240px;overflow:auto}dialog{max-width:min(630px,95%);color:inherit;padding:28px;max-height:90vh;overflow:auto}dialog::backdrop{background:#14244966}#lab{margin-top:20px;overflow:auto}table{border-spacing:3px;width:100%;font:13px monospace;text-align:center}td{padding:7px 3px;border-radius:4px}footer{margin-top:19px;color:#647287}.mini{font-size:13px;padding:8px 10px}.note{font-size:13px;color:#667388}.tray .identity{gap:8px}.switch{color:var(--blue);background:#edf1ff}
+@media(max-width:950px){.layout{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr}.fan{margin:10px auto 20px}.hand .card{font-size:17px}}
+@media(max-width:620px){header{padding:12px 9px}nav{gap:4px}nav button{font-size:12px;padding:8px 6px}strong{font-size:22px}.logo{width:21px;font:20px/28px Georgia;height:28px;margin-right:5px}main{padding:14px 8px}.field,.tray{padding:12px}.fan .back{width:34px;height:47px;margin-right:-13px}.fan{padding-right:14px;margin:5px auto 13px}.center{gap:26px}.center button{width:63px;height:88px;font-size:17px}.card em{font-size:30px}.status{font-size:16px;margin-top:13px}.hand{flex-wrap:wrap;padding:0;margin:23px 0 13px;row-gap:14px}.hand .card{width:16%;margin:0;height:clamp(72px,21vw,103px);padding:4px}.mini{font-size:12px;padding:7px}.tray .avatar,footer{display:none}aside{display:block}aside section{margin-bottom:10px}.layout{margin-top:10px}small,.tag{font-size:10px}.tray .row{gap:3px}.hand .card.selected{transform:translateY(-9px)!important}}
+</style>
+<header><strong><span class=logo>Σ</span>rummy<i>Lab</i></strong><nav><button class=plain onclick="rules()">Rules</button><button id=tutorial onclick="toggleMode()">Tutorial</button><button class=primary onclick="restart()">＋ New game</button></nav></header>
+<main><div class=row><span class=tag id=turn></span><small id=record></small></div><div class=layout><div class=table><div class=field><div class=row><div class=identity><div class=avatar>π</div><div><b>Lab Bot</b><small id=botinfo></small></div></div><small id=round></small></div>
+<div class=fan id=fan></div><div class=center id=piles></div><div class=status id=message></div></div>
+<div class=tray><div class=row><div class=identity><div class=avatar style="background:#274fd1">Y</div><div><b>You</b><small id=count></small></div></div><nav><button class=mini onclick="sortHand()">↕ Sort</button><button class=mini onclick="group()">Auto-group</button></nav></div><div class=hand id=cards></div><div class=actions id=actions></div></div></div>
+<aside><section><h2>Winning hand</h2><small>10 cards · 3 groups</small><div class=goal><i>4</i><i>5</i><i>6</i><i>7</i><span>Suited run</span></div><div class=goal><i>8</i><i>8</i><i>8</i><span>Run or trips</span></div><div class=goal><i>J</i><i>Q</i><i>K</i><span>Run or trips</span></div><div class=note>Ace plays high or low.</div></section>
+<section class=log><h2>Move history</h2><div class=scroll id=historyList></div></section></aside></div>
+<section id=lab hidden></section><footer class=row><span class=mono>rummyLab / 01</span><span class=note>Drag to rearrange · Select a card to discard</span></footer></main>
+<dialog id=modal><button style="float:right" onclick="modal.close()">Close</button><div id=bodyText></div></dialog>
+<script id=engine>
+const deck=Array.from({length:52},(_,i)=>i), suits='♠♥♦♣', ranks='A 2 3 4 5 6 7 8 9 10 J Q K'.split(' ')
+const label=c=>ranks[c%13]+suits[c/13|0], without=(a,c)=>a.filter(x=>x!==c)
+function shuffle(a){
+ for(let i=a.length-1;i;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+ return a
+}
+const runs=[], triples=[]
+for(let s=0;s<4;s++)for(let n of [3,4])for(let j=0;j<=14-n;j++)
+ (n===4?runs:triples).push(Array.from({length:n},(_,k)=>13*s+(j+k)%13))
+for(let r=0;r<13;r++)for(let s=0;s<4;s++)triples.push([0,1,2,3].filter(i=>i!==s).map(i=>13*i+r))
+const melds=[...runs,...triples], byCard=deck.map(c=>melds.filter(m=>m.includes(c)))
+function win(h){
+ if(h.length<10)return
+ let t=triples.filter(m=>m.every(c=>h.includes(c)))
+ for(let r of runs)if(r.every(c=>h.includes(c)))
+ for(let a of t)if(!a.some(c=>r.includes(c)))
+ for(let b of t)if(!b.some(c=>r.includes(c)||a.includes(c)))return [...r,...a,...b]
+}
+// Each row is a legal disjoint 4+3+3 target.
+let targets
+function optimize(h,dead=[]){
+ if(!targets){
+ let rows=[]
+ for(let r of runs)for(let [i,a] of triples.entries())if(!a.some(c=>r.includes(c)))
+ for(let b of triples.slice(i+1))if(!b.some(c=>r.includes(c)||a.includes(c)))rows.push(...r,...a,...b)
+ targets=Uint8Array.from(rows)
+ }
+ let val=new Float64Array(52),best=-1,order
+ for(let c of dead)val[c]=-.36
+ for(let c of h)val[c]=1
+ for(let i=0;i<targets.length;i+=10){
+ let score=0
+ for(let j=0;j<10;j++)score+=val[targets[i+j]]
+ if(score>best){best=score;order=i}
+ }
+ let a=Array.from(targets.slice(order,order+10)).filter(c=>h.includes(c))
+ return [...a,...h.filter(c=>!a.includes(c))]
+}
+function ai({hand,pile,known,events,style=1}){
+ const top=pile.at(-1),free=deck.filter(c=>![...hand,...pile,...known].includes(c))
+ const bias=deck.map(()=>0)
+ for(let [i,e] of events.entries())if(e.human){
+ let f=Math.pow(.92,events.length-i-1)*style
+ for(let [x,v] of [[e.offer,e.open&&e.drop!==e.offer?.66:-.18],[e.drop,-.32]])
+ for(let m of byCard[x])for(let c of m)if(c!==x)bias[c]+=v*f
+ }
+ // Sample hidden cards without replacement, preserving exact hand size.
+ const p=deck.map(()=>0),danger=deck.map(()=>0),freq=melds.map(()=>0),done=melds.map(()=>0)
+ let samples=[],N=700,near=0,eta=0
+ const weights=deck.map(c=>Math.exp(Math.max(-2,Math.min(2,bias[c]))))
+ for(let i=0;i<N;i++){
+ let pool=free.slice(),opp=known.slice(),sum=pool.reduce((v,c)=>v+weights[c],0)
+ while(opp.length<10){
+ let u=Math.random()*sum,j=0
+ while(j<pool.length-1&&(u-=weights[pool[j]])>0)j++
+ let c=pool.splice(j,1)[0];opp.push(c);sum-=weights[c]
+ }
+ if(i<120)samples.push(opp)
+ for(let c of opp)p[c]+=1/N
+ let potential=new Set(),complete=0
+ melds.forEach((m,j)=>{
+ let missing=m.filter(c=>!opp.includes(c))
+ if(!missing.length){done[j]+=1/N;complete++}
+ if(missing.length===1){freq[j]+=1/N;potential.add(missing[0])}
+ })
+ let outs=0
+ for(let c of potential){
+ let finish=complete>=2&&win([...opp,c])
+ if(finish&&pool.includes(c))outs++
+ danger[c]+=(finish?20:1)/N
+ }
+ near+=outs/Math.max(1,pool.length)/N
+ eta+=(outs?(pool.length+1)/(outs+1):Math.max(2,12-3*complete-.35*potential.size))/N
+ }
+ const stock=deck.map(c=>free.includes(c)?Math.max(0,1-p[c]):0)
+ const blocked=[...pile,...known]
+ // Score disjoint partial groups with live completion cards.
+ function value(h,neutral=false){
+ let options=[[],[]],outs=new Set()
+ for(let m of melds){
+ let mask=0,n=0,live=1,last
+ for(let c of m){
+ let k=h.indexOf(c)
+ if(k>=0){mask|=1<<k;n++}
+ else {last=c;live*=neutral?.75:blocked.includes(c)?.035:1-.85*p[c]}
+ }
+ if(n<2)continue
+ let gap=m.length-n
+ if(gap===1)outs.add(last)
+ options[+(m.length===3)].push([mask,gap===0?n*3.5:n*(gap===1?1.2+1.5*live:.55+.65*live)])
+ }
+ let best=0
+ for(let [r,x] of [[0,0],...options[0]]){
+ best=Math.max(best,x)
+ for(let [a,y] of options[1])if(!(a&r)){
+ best=Math.max(best,x+y)
+ for(let [b,z] of options[1])if(!(b&(a|r)))best=Math.max(best,x+y+z)
+ }}
+ return best+[...outs].reduce((v,c)=>v+(neutral?.75:stock[c])*.18,0)
+ }
+ function choose(draw){
+ let h=[...hand,draw],w=win(h)
+ if(w)return {drop:h.find(c=>!w.includes(c)),score:100,draw}
+ let best={score:-Infinity},scores={}
+ for(let c of h){
+ let score=value(without(h,c))-danger[c]*2.8
+ scores[c]=score; if(score>best.score)best={drop:c,score,draw}
+ }
+ return {...best,scores}
+ }
+ let open=choose(top),closed=0,total=0,choices={}
+ for(let c of free){
+ let a=choose(c);choices[c]=a;closed+=stock[c]*a.score;total+=stock[c]
+ }
+ closed/=total||1
+ let own=value(hand,true)
+ let estimate=samples.reduce((v,h)=>v+1/(1+Math.exp((value(h,true)-own)/5)),0)/samples.length
+ return {estimate,take:open.score===100||(open.drop!==top&&open.score>closed),open,closed,choices,p,stock,near,eta,danger,
+ hypotheses:melds.map((m,i)=>({m,f:freq[i],d:done[i]})).sort((a,b)=>b.f+b.d-a.f-a.d).slice(0,5)}
+}
+</script><script>
+const $=id=>document.getElementById(id),pct=x=>Math.round(100*x)+'%',names=a=>a.map(label).join(' ')
+let me,bot,pile,stock,events,seen,seenBot,phase,picked,selected,offer,openDraw,result,last,worker,serial=0,tutorialMode=false,wins=0,losses=0,game=0,style=1,reviewData=[],initial
+const source=$('engine').textContent+'\nonmessage=e=>postMessage(ai(e.data))'
+function compute(input,cb){
+ worker?.terminate()
+ let u=URL.createObjectURL(new Blob([source],{type:'text/javascript'}))
+ worker=new Worker(u);URL.revokeObjectURL(u)
+ let id=++serial,finish=a=>{if(serial!==id)return;serial++;clearTimeout(timeout);worker.terminate();cb(a)}
+ let timeout=setTimeout(()=>finish(null),8500)
+ worker.onmessage=e=>finish(e.data)
+ worker.onerror=()=>finish(null)
+ worker.postMessage(input)
+}
+function start(){
+ serial++;worker?.terminate();game++;practice=tutorialMode
+ stock=shuffle(deck.slice());me=stock.splice(0,10);bot=stock.splice(0,10);pile=[stock.pop()];initial=pile[0]
+ events=[];seen=[];seenBot=[];last=null;selected=null;result='';phase='draw';reviewData=[]
+ if(win(me)||win(bot))end();else render()
+}
+function restart(){
+ if(!result&&!confirm('End this hand and deal again?'))return
+ start()
+}
+function toggleMode(){
+ if(!tutorialMode&&!result&&!confirm('Tutorial reveals the bot’s analysis. This hand will be unscored. Continue?'))return
+ tutorialMode=!tutorialMode
+ if(tutorialMode&&!result)practice=true
+ render()
+}
+let practice=false
+function end(){
+ phase='end';let a=win(me),b=win(bot)
+ result=a&&b?'Both hands win · Draw':a?'You win!':'Lab Bot wins'
+ if(!practice&&a!==b){if(a&&!b)wins++;if(b&&!a)losses++}
+ if(a)me=a;if(b)bot=b
+ render()
+}
+function refill(){
+ if(!stock.length&&pile.length>1){let c=pile.pop();stock=shuffle(pile);pile=[c]}
+}
+function draw(open){
+ if(phase!=='draw')return
+ offer=pile.at(-1);openDraw=open
+ picked=open?pile.pop():stock.pop();me.push(picked);selected=null;phase='drop';render()
+}
+function discard(){
+ if(phase!=='drop'||selected==null)return
+ let data={hand:without(me,picked),pile:openDraw?[...pile,offer]:pile.slice(),known:seenBot.slice(),events:events.map(e=>({...e,human:!e.human}))}
+ reviewData.push({data,picked,drop:selected,open:openDraw})
+ if(openDraw)seen.push(picked)
+ me=without(me,selected);seen=without(seen,selected);pile.push(selected)
+ events.push({human:true,offer,open:openDraw,drop:selected})
+ style=.94*style+.06*(openDraw?1.35:.8)
+ selected=null
+ if(win(me))return end()
+ refill();phase='think';render()
+ let input={hand:bot.slice(),pile:pile.slice(),known:seen.slice(),events,style}
+ compute(input,a=>{
+ let offer=pile.at(-1),open=a?.take??!!win([...bot,offer]),c=open?pile.pop():stock.pop()
+ let next=[...bot,c],w=win(next)
+ let drop=w?next.find(x=>!w.includes(x)):a?(open?a.open:a.choices[c]).drop:optimize(next).at(-1)
+ last={input,a,drop,open,c};reviewData.at(-1).belief=last
+ if(open)seenBot.push(c)
+ seenBot=without(seenBot,drop);bot=without(next,drop);pile.push(drop)
+ events.push({human:false,offer,open,drop})
+ if(win(bot))return end()
+ refill();phase='draw';render()
+ })
+}
+function card(c,extra=''){
+ return '<button class="card '+([1,2].includes(c/13|0)?'red ':'')+(selected===c?'selected':'')+'" '+extra+' aria-label="'+label(c)+'">'+ranks[c%13]+'<em>'+suits[c/13|0]+'</em><span>'+ranks[c%13]+'</span></button>'
+}
+function render(){
+ if(!events.length&&phase==='draw')practice=tutorialMode
+ $('tutorial').className=tutorialMode?'switch':''
+ $('tutorial').textContent=tutorialMode?'Exit tutorial':'Tutorial'
+ $('turn').textContent=(practice?'Practice':'Match')+' '+String(game).padStart(2,'0')+'  /  '+(result?'Finished':phase==='think'?'Bot turn':'Your turn')
+ $('record').textContent='You '+wins+'  ·  '+losses+' Bot'
+ $('round').textContent='Turn '+(events.length+1)
+ $('botinfo').textContent=bot.length+' cards'
+ $('fan').innerHTML=result?'<b>'+names(bot)+'</b>':'<i class=back></i>'.repeat(bot.length)
+ let disabled=phase==='draw'?'':'disabled'
+ $('piles').innerHTML='<div><button aria-label="Draw from stock" class=back '+disabled+' onclick="draw(false)"></button><small>Stock · '+stock.length+'</small></div><div>'+(pile.length?card(pile.at(-1),disabled+' onclick="draw(true)"'):'<div style="height:88px"></div>')+'<small>Discard · '+pile.length+'</small></div>'
+ $('message').textContent=result||({draw:'Draw from the stock or take '+label(pile.at(-1))+'.',drop:'Select one card to discard.',think:'Lab Bot is evaluating its moves…'})[phase]
+ $('count').textContent=me.length+' cards'
+ $('cards').innerHTML=me.map(c=>card(c,'data-c="'+c+'"')).join('')
+ $('actions').innerHTML=result?'<button onclick="review()">Game review</button><button class=primary onclick="start()">Deal again</button>':'<button class=primary '+(selected==null?'disabled':'')+' onclick="discard()">Discard '+(selected==null?'card':label(selected))+'</button>'
+ $('historyList').innerHTML=events.map((e,i)=>'<div class=entry><b>'+(i+1)+' · '+(e.human?'You':'Bot')+'</b><br>Drew '+(e.open?label(e.offer):'from stock')+' → '+label(e.drop)+'</div>').reverse().join('')+'<div class=entry>Opening discard · '+label(initial)+'</div>'
+ $('lab').hidden=!tutorialMode
+ if(tutorialMode)$('lab').innerHTML='<h2>Bot notebook</h2>'+(last?.a?analysisView(last):'Play a turn to see the bot’s beliefs before its draw. X = bot, O = known opponent, K = discard.')
+}
+function analysisView({input,a,drop,open,c}){
+ let rows=suits.split('').map((s,i)=>'<tr><th>'+s+'</th>'+ranks.map((_,j)=>{
+ let k=i*13+j,t=input.hand.includes(k)?'X':input.known.includes(k)?'O':input.pile.includes(k)?'K':pct(a.p[k])
+ return '<td title="Stock '+pct(a.stock[k])+'" style="background:rgba(49,88,204,'+(.05+.34*a.p[k])+')">'+t+'</td>'
+ }).join('')+'</tr>').join('')
+ return '<p>Before the last bot draw · X bot · O confirmed human · K discard · % estimated human ownership. Hover for stock probability.</p><table><tr><th></th>'+ranks.map(r=>'<th>'+r+'</th>').join('')+'</tr>'+rows+'</table><p>Open score '+a.open.score.toFixed(2)+' · Expected stock score '+a.closed.toFixed(2)+'. Took '+label(c)+(open?' from discard':' from stock')+', dropped '+label(drop)+'. Scores reward disjoint groups and available draws, and penalize helping you.</p><p>Estimated human win on next blind draw '+pct(a.near)+' · Rough turns to finish '+a.eta.toFixed(1)+'</p><b>Likely human groups</b>'+a.hypotheses.map(x=>'<div class=entry>'+names(x.m)+' · one short '+pct(x.f)+' · complete '+pct(x.d)+'</div>').join('')
+}
+function sortHand(){me.sort((a,b)=>a-b);render()}
+function group(){me=optimize(me,pile);render()}
+function show(html){$('bodyText').innerHTML=html;$('modal').showModal()}
+function rules(){show('<h2>How to play</h2><p>Draw the exposed discard or one random stock card. Select any card, including the one you drew, then press Discard.</p><p>Win automatically with a suited run of four and two groups of three. Each smaller group can be a suited run or three equal ranks. Each card counts once. Aces go low or high, never around the corner. No jokers.</p><p>Hands stay hidden until the end. A winning deal counts immediately. If both win on the deal, it’s a draw. When stock runs out, all discards except the top card are shuffled back.</p><p>Drag cards to reorder them. Auto-group puts cards for a possible winning layout together. Tutorial reveals the bot’s previous decision.</p>')}
+function review(){
+ show('<h2>Game review</h2><p>You · '+names(me)+'<br>Bot · '+names(bot)+'</p><p>Move quality compares your choices with a fresh estimate using only what you knew. Scores are heuristic.</p><p>Estimated win chance by turn · Based on relative hand strength, uncalibrated.</p><div id=chart></div><div id=report></div>')
+ let i=0,points=[]
+ function step(){
+ if(!$('modal').open||i>=reviewData.length)return
+ let r=reviewData[i++]
+ compute(r.data,a=>{
+ if(!a)return
+ let opt=r.open?a.open:a.choices[r.picked],miss=opt.score===100&&opt.drop!==r.drop&&!win(without([...r.data.hand,r.picked],r.drop))
+ points.push(a.estimate)
+ let xy=points.map((v,j)=>(8+j*484/Math.max(1,reviewData.length-1))+','+(105-100*v))
+ $('chart').innerHTML='<svg viewBox="0 0 500 115"><path d="M0 55H500" stroke="#aaa" stroke-dasharray="4 4"/><polyline points="'+xy.join(' ')+'" fill="none" stroke="#274fd1" stroke-width="3"/>'+xy.map(v=>'<circle cx="'+v.split(',')[0]+'" cy="'+v.split(',')[1]+'" r="4" fill="#274fd1"/>').join('')+'</svg>'
+ let loss=opt.score-(opt.scores?.[r.drop]??opt.score)
+ $('report').innerHTML+='<div class=entry><b>Turn '+(2*i-1)+' · '+(miss?'Missed win':loss>5?'Blunder':loss>2?'Mistake':opt.drop===r.drop&&a.take===r.open?'Best match':'Alternative')+' · '+pct(a.estimate)+'</b><br>Draw preference · '+(a.take?label(r.data.pile.at(-1)):'stock')+'<br>After drawing '+label(r.picked)+' · discarded '+label(r.drop)+' · engine preferred '+label(opt.drop)+'</div>'
+ if(r.belief?.a)$('report').innerHTML+='<details><summary>Bot beliefs after your discard</summary>'+analysisView(r.belief)+'</details>'
+ step()
+ })
+ }
+ step()
+}
+let drag
+$('cards').onpointerdown=e=>{
+ let b=e.target.closest('button');if(!b)return
+ drag={b,c:+b.dataset.c,x:e.clientX,y:e.clientY};b.setPointerCapture(e.pointerId)
+}
+$('cards').onpointermove=e=>{
+ if(!drag)return
+ let {b,x,y}=drag
+ b.style.zIndex=5;b.style.setProperty('transform','translate('+(e.clientX-x)+'px,'+(e.clientY-y)+'px)','important')
+}
+$('cards').onpointercancel=()=>{drag=null;render()}
+$('cards').onpointerup=e=>{
+ if(!drag)return
+ let {b,c,x,y}=drag;drag=null;b.style.pointerEvents='none'
+ let t=document.elementFromPoint(e.clientX,e.clientY)?.closest('[data-c]')
+ if(Math.hypot(e.clientX-x,e.clientY-y)<7){if(phase==='drop')selected=selected===c?null:c}
+ else if(t){let j=me.indexOf(+t.dataset.c);me=without(me,c);me.splice(j,0,c)}
+ render()
+}
+$('cards').onclick=e=>{if(!e.detail&&phase==='drop'){let b=e.target.closest('button');if(b){selected=+b.dataset.c;render()}}}
+start()
+</script></html>
